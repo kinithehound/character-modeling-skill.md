@@ -1,0 +1,14 @@
+interface:
+  display_name: Anime Character Modeling
+  short_description: Model, rig and animate characters with Cycles checks
+  default_prompt: Use $model-anime-characters to rig my Blender character, animate
+    it and inspect each attempt in Cycles.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
